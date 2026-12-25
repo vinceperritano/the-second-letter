@@ -41,3 +41,5 @@ blockquote p{margin:0}
 .footer{margin-top:2.4rem;border-top:1px solid var(--rule);border-bottom:0}
 @media(max-width:40rem){.hero,.shelf{grid-template-columns:1fr}.hero img{justify-self:start;width:min(65%,15rem)}.hero{gap:.7rem;padding-bottom:2rem}}
 .byline{max-width:43ch;margin-bottom:0;font:500 .9rem/1.55 system-ui,sans-serif;color:var(--muted)}
+
+.essay h2{margin:2rem 0 .65em}.essay .essay-author{font-size:1rem;color:var(--muted);margin-bottom:2rem}.essay figure{margin-block:2rem}.essay figure a{display:block}.essay .source-note{font-size:1rem;overflow-wrap:anywhere;scroll-margin-top:1rem}.essay .source-note:target{background:var(--panel);outline:2px solid var(--rule);outline-offset:.4rem}
